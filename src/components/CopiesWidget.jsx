@@ -44,7 +44,7 @@ export default function CopiesWidget({ onOpenGame }) {
     }
 
     async function handleLimparFinalizadas() {
-        await learFinishedCopies();
+        await clearFinishedCopies();
         carregar();
     }
 
